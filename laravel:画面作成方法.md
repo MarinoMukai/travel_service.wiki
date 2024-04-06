@@ -8,38 +8,38 @@ laravelでの画面の作り方
 ①routesファイルの編集<br>
 ex)<br>
 ```php
-use App\Http\Controllers\TravelController;
+use App\Http\Controllers\SampleController;
 ```
 ```php
-Route::get('travel/index', [TravelController::class, 'index']);
+Route::get('sample/index', [SampleController::class, 'index']);
 ```
 <br><br>
 ②コントローラーの作成<br>
-app/Http/Controllers/TravelContoroller.phpを作成<br><br>
+app/Http/Controllers/SamplelContoroller.phpを作成<br><br>
 ```php
 <?php
 
 namespace App\Http\Controllers;
 
-class TravelController extends Controller {
+class SampleController extends Controller {
     public function index() {
         
-        return view('Travel.index');
+        return view('Sample.index');
     }
 }
 ```
 <br><br>
 ③viewの作成<br>
-resouces/views/Travelのフォルダを作成。<br>
-resouces/views/Travel/index.blade.phpを作成<br>
+resouces/views/Sampleのフォルダを作成。<br>
+resouces/views/Sample/index.blade.phpを作成<br>
 <br>
 適当に文字を打って、それが表示されたら完成。お疲れ様です！！！！！
 <br><br>
-今回はtravel/indexを作ったが、travel/upgradeを作りたい際は、indexのところをupgradeに変えて、追加したら作ることができます。<br>
+今回はsample/indexを作ったが、sample/upgradeを作りたい際は、indexのところをupgradeに変えて、追加したら作ることができます。<br>
 (ちなみに、indexの部分はactionと言います。コントローラーにindexとupgradeのactionがあります的な感じです。)<br><br>
 urlの構成<br>
 ```php
-http://localhost/travel/index
+http://localhost/sample/index
 ```
 
 
