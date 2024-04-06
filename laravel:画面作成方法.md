@@ -33,7 +33,7 @@ class TravelController extends Controller {
 resouces/views/Travelのフォルダを作成。<br>
 resouces/views/Travel/index.blade.phpを作成<br>
 <br>
-適当に文字を打って、それが表示されたら完成。
+適当に文字を打って、それが表示されたら完成。お疲れ様です！！！！！
 <br><br>
 今回はtravel/indexを作ったが、travel/upgradeを作りたい際は、indexのところをupgradeに変えて、追加したら作ることができます。<br>
 (ちなみに、indexの部分はactionと言います。コントローラーにindexとupgradeのactionがあります的な感じです。)<br><br>
